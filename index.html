@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Naughty or Nice Checker</title>
+
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        <div class="card">
+                            <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                            <div class="card-body">
+                                <h4 class="card-title">Are you on the nice list this year?</h4>
+                                <p class="card-text">Answer each question. Blank counts as a No.</p>
+
+                                <div class="mb-3">
+                                    <label for="q1" class="form-label fw-semibold">Did you help someone this week?</label>
+                                    <select id="q1" class="form-select">
+                                        <option value="">Choose</option>
+                                        <option value="nice">Yes</option>
+                                        <option value="naughty">No</option>
+                                    </select>
+                                </div>
+                            
+                                <div class="mb-3">
+                                    <label for="q2" class="form-label fw-semibold">Were you mean to anyone this month?</label>
+                                    <select id="q2" class="form-select">
+                                        <option value="">Choose</option>
+                                        <option value="naughty">Yes</option>
+                                        <option value="nice">No</option>
+                                    </select>
+                                </div>
+
+
+                                <div class="mb-3">
+                                    <label for="q3" class="form-label fw-semibold">Did you listen to your parents?</label>
+                                    <select id="q3" class="form-select">
+                                        <option value="">Choose</option>
+                                        <option value="nice">Yes</option>
+                                        <option value="naughty">No</option>
+                                    </select>
+                                </div>
+
+
+                                <div class="mb-3">
+                                    <label for="q4" class="form-label fw-semibold">Did you touch the elf on the shelf?</label>
+                                    <select id="q4" class="form-select">
+                                        <option value="">Choose</option>
+                                        <option value="naughty">Yes</option>
+                                        <option value="nice">No</option>
+                                    </select>
+                                </div>
+
+
+                                <div class="mb-3">
+                                    <label for="q5" class="form-label fw-semibold">Is your name Jake?</label>
+                                    <select id="q5" class="form-select">
+                                        <option value="">Choose</option>
+                                        <option value="naughty">Yes</option>
+                                        <option value="nice">No</option>
+                                    </select>
+                                </div>
+
+                                <button class="btn btn-lg" onclick="checkNaughtyOrNice()">
+                                    Check My Status
+                                </button>
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </main>
+        <footer>
+
+            <script src="script.js"></script>
+
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
